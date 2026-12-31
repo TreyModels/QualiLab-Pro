@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Guide keyboard shortcut and desktop navigation",
+    "expected": 14,
+    "actual": 14,
+    "passed": true
+  },
+  {
+    "name": "Search by Greek symbol routes to coder agreement",
+    "expected": "Coder Agreement",
+    "actual": "Coder Agreement",
+    "passed": true
+  },
+  {
+    "name": "Current screen routes to agreement help",
+    "expected": "page",
+    "actual": "page",
+    "passed": true
+  },
+  {
+    "name": "Punctuation is treated as a literal search",
+    "expected": "No matching topics",
+    "actual": "No matching topics",
+    "passed": true
+  },
+  {
+    "name": "CSV template has two importable source rows",
+    "expected": [
+      2,
+      "I save time, but I miss the office."
+    ],
+    "actual": [
+      2,
+      "I save time, but I miss the office."
+    ],
+    "passed": true
+  },
+  {
+    "name": "Opening the guide leaves the current study alone",
+    "expected": "Remote Work Study",
+    "actual": "Remote Work Study",
+    "passed": true
+  },
+  {
+    "name": "Separate practice project created and next task unlocked",
+    "expected": [
+      "Practice · Remote work",
+      "2"
+    ],
+    "actual": [
+      "Practice · Remote work",
+      "2"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Exercise selects the exact target phrase",
+    "expected": "finish complex architecture specs before 11 a.m.",
+    "actual": "finish complex architecture specs before 11 a.m.",
+    "passed": true
+  },
+  {
+    "name": "Detect real coding progress",
+    "expected": "3",
+    "actual": "3",
+    "passed": true
+  },
+  {
+    "name": "Demo query checks co-occurrence in three interviews",
+    "expected": 3,
+    "actual": 3,
+    "passed": true
+  },
+  {
+    "name": "Detect the saved query",
+    "expected": "4",
+    "actual": "4",
+    "passed": true
+  },
+  {
+    "name": "Exercise detects support evidence on a finding",
+    "expected": "5",
+    "actual": "5",
+    "passed": true
+  },
+  {
+    "name": "Exercise detects challenge evidence on a finding",
+    "expected": "6",
+    "actual": "6",
+    "passed": true
+  },
+  {
+    "name": "Training export includes evidence and confirms task completion",
+    "expected": [
+      2,
+      true
+    ],
+    "actual": [
+      2,
+      true
+    ],
+    "passed": true
+  },
+  {
+    "name": "Switching back leaves the original reference count intact",
+    "expected": "21",
+    "actual": "21",
+    "passed": true
+  },
+  {
+    "name": "All guide topics fit 320px",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "All guide topics fit 390px",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "All guide topics fit 768px",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "All guide topics fit 1024px",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Touch access through More opens Guide",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "No unhandled guide exceptions",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  }
+]

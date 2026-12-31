@@ -1,0 +1,189 @@
+{
+  "id": "synth",
+  "name": "Analysis fixture",
+  "docs": [
+    {
+      "id": "d0",
+      "title": "Trial 0",
+      "role": "Instructor",
+      "mode": "Desk",
+      "tenure": "Senior",
+      "content": "Focus time helps. Athena said Slack is useful. Remote remote."
+    },
+    {
+      "id": "d1",
+      "title": "Trial 1",
+      "role": "Student",
+      "mode": "Desk",
+      "tenure": "New",
+      "content": "Lost a whole day. Remote work. Slack and slack and slacker."
+    },
+    {
+      "id": "d2",
+      "title": "Trial 2",
+      "role": "Instructor",
+      "mode": "",
+      "tenure": "Senior",
+      "content": "中文试验，远程工作很好。 Éléphant éléphant. C++ + C++ remote."
+    },
+    {
+      "id": "d3",
+      "title": "Trial 3",
+      "role": "",
+      "mode": "Field",
+      "tenure": "",
+      "content": "Uninterrupted working sessions. Remote."
+    },
+    {
+      "id": "d4",
+      "title": "Trial 4",
+      "role": "Student",
+      "mode": "Field",
+      "tenure": "New",
+      "content": "Acute burnout. Remote work remote work."
+    },
+    {
+      "id": "d5",
+      "title": "Trial 5",
+      "role": "Student",
+      "mode": "Desk",
+      "tenure": "New",
+      "content": "I love Zoom.\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx xyz."
+    },
+    {
+      "id": "d6",
+      "title": "Trial 6",
+      "role": "Instructor",
+      "mode": "Field",
+      "tenure": "Senior",
+      "content": "No ratings available."
+    }
+  ],
+  "codes": [
+    {
+      "id": "c0",
+      "name": "Benefit",
+      "parentId": null,
+      "color": "#000011",
+      "desc": "Benefit & test"
+    },
+    {
+      "id": "c1",
+      "name": "Focus",
+      "parentId": "c0",
+      "color": "#000012",
+      "desc": "Focus & test"
+    },
+    {
+      "id": "c2",
+      "name": "Risk",
+      "parentId": null,
+      "color": "#000013",
+      "desc": "Risk & test"
+    },
+    {
+      "id": "c3",
+      "name": "Deep focus",
+      "parentId": "c1",
+      "color": "#000014",
+      "desc": "Deep focus & test"
+    },
+    {
+      "id": "c4",
+      "name": "No ratings",
+      "parentId": null,
+      "color": "#000015",
+      "desc": "No ratings & test"
+    }
+  ],
+  "spans": [
+    {
+      "id": "s0",
+      "docId": "d0",
+      "codeId": "c1",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "id": "s1",
+      "docId": "d0",
+      "codeId": "c2",
+      "start": 1,
+      "end": 7
+    },
+    {
+      "id": "s2",
+      "docId": "d1",
+      "codeId": "c2",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "id": "s3",
+      "docId": "d2",
+      "codeId": "c3",
+      "start": 0,
+      "end": 4
+    },
+    {
+      "id": "s4",
+      "docId": "d3",
+      "codeId": "c1",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "id": "s5",
+      "docId": "d4",
+      "codeId": "c2",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "id": "s6",
+      "docId": "d4",
+      "codeId": "c0",
+      "start": 7,
+      "end": 11
+    },
+    {
+      "id": "s7",
+      "docId": "d5",
+      "codeId": "c1",
+      "start": 0,
+      "end": 175
+    },
+    {
+      "id": "s8",
+      "docId": "d5",
+      "codeId": "c2",
+      "start": 177,
+      "end": 179
+    }
+  ],
+  "coderB": {
+    "d0|c1": false,
+    "d0|c2": false,
+    "d0|c3": true,
+    "d1|c0": false,
+    "d1|c1": false,
+    "d1|c2": true,
+    "d1|c3": false,
+    "d2|c0": false,
+    "d2|c1": true,
+    "d2|c2": false,
+    "d2|c3": false,
+    "d3|c0": true,
+    "d3|c1": false,
+    "d3|c2": false,
+    "d3|c3": true,
+    "d4|c0": false,
+    "d4|c1": false,
+    "d4|c2": true,
+    "d4|c3": false,
+    "d5|c0": false,
+    "d5|c1": true,
+    "d5|c2": false,
+    "d5|c3": false
+  }
+}

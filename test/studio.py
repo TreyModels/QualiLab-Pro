@@ -1,0 +1,152 @@
+"""Offline reading, text coverage, Unicode boundary editing, and small-screen checks."""
+import csv
+import io
+import json
+import os
+import sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+results=[]
+def check(name,expected,actual):
+    row=dict(name=name,expected=expected,actual=actual,passed=expected==actual)
+    results.append(row)
+    print('PASS' if row['passed'] else 'FAIL',name,str(actual)[:180],flush=True)
+    Path('studio-results.json').write_text(json.dumps(results,indent=2,ensure_ascii=False))
+def fixture():
+    return dict(
+        id='studio',name='Coverage check',
+        docs=[dict(id='a',title='First',content='A👩‍💻éBC. Second.\nAnother line.'),dict(id='b',title='Second',content='Untouched.')],
+        codes=[dict(id='x',name='Main',color='#01a680'),dict(id='y',parentId='x',name='Child',color='#479bed')],
+        spans=[dict(id='s1',docId='a',codeId='x',start=0,end=8),
+               dict(id='s2',docId='a',codeId='y',start=1,end=10),
+               dict(id='s3',docId='a',codeId='x',start=8,end=10)])
+def no_overflow(p):
+    return p.evaluate("""()=>[...document.querySelectorAll('#app,#rail,#rail [data-tab],#top,.toolbar,.dockline,#reader,#popup,dialog,.ref-foot,.ref-edges,.cov-filter')].filter(el=>el.clientWidth>0&&el.scrollWidth>el.clientWidth+1).map(el=>[el.id,el.className,el.scrollWidth-el.clientWidth])""")
+def suite(p):
+    c=p.click
+    def pic(name):
+        if os.getenv('STUDIO_SHOTS'):p.screenshot(path=os.path.join(os.environ['STUDIO_SHOTS'],name+'.png'))
+    c('#coverage')
+    pic('cov')
+    check('All four demo sources in coverage',4,p.locator('[data-coverage]').count())
+    c('[data-close-modal=coverage-view]')
+    c('[data-refs=s1]')
+    check('Select a specific passage for a finding',1,p.locator('[data-cite=s1]').count())
+    pic('inspecting')
+    c('#adjust-ref')
+    c('#ref-sentence')
+    pic('adj')
+    check('Expand to sentence','Maya: Honestly, my uninterrupted deep work blocks have doubled.',p.inner_text('#ref-preview mark'))
+    c('#ref-paragraph')
+    check('Expand to paragraph', True,p.inner_text('#ref-preview mark').endswith('feeling watched.'))
+    c('#ref-reset')
+    check('Reset restores the exact original text','my uninterrupted deep work blocks have doubled',p.inner_text('#ref-preview mark'))
+    p.keyboard.press('Escape');c('#close-ref')
+    c('#btn-open-import')
+    p.set_input_files('#import-file-input',dict(name='coverage.json',mimeType='application/json',buffer=json.dumps(fixture()).encode()))
+    c('#confirm-import')
+    p.wait_for_selector('[data-source=a]')
+    p.select_option('#source-order','uncoded')
+    check('Filter sources with no references',['b'],p.locator('[data-source]').evaluate_all('els=>els.map(el=>el.dataset.source)'))
+    c('.source-filter-pill')
+    c('#coverage')
+    length=len(fixture()['docs'][0]['content'].encode('utf-16-le'))//2
+    check('Union of overlapping ranges counts each unit once',f'3 references · 10 of {length} units coded',p.inner_text('.cov-count'))
+    p.select_option('#coverage-sort','least')
+    check('Sort by lowest coverage', ['b','a'],p.locator('[data-coverage]').evaluate_all('els=>els.map(el=>el.dataset.coverage)'))
+    p.select_option('#coverage-filter','x')
+    check('Parent includes child code by default',f'3 references · 10 of {length} units coded',p.inner_text('.cov-count'))
+    p.uncheck('#coverage-descendants')
+    check('Exclude child codes from totals',f'2 references · 10 of {length} units coded',p.inner_text('.cov-count'))
+    p.select_option('#coverage-filter','y')
+    check('Filter by a child code',f'1 reference · 9 of {length} units coded',p.inner_text('.cov-count'))
+    with p.expect_download() as dl: c('#coverage-export')
+    data=list(csv.DictReader(io.StringIO(dl.value.path().read_text('utf-8-sig'))))
+    check('Coverage CSV matches filter, order and original IDs',[['b','y','0'],['a','y','9']],[[r['Source ID'],r['Code ID'],r['Covered UTF-16 units']] for r in data])
+    c('[data-coverage=b]');c('[data-gap="0"]')
+    check('Open uncoded material in context','Untouched.',p.inner_text('[data-focus]'))
+    c('[data-source=a]')
+    c('[data-refs="s1 s2"]')
+    p.select_option('#inspect-code','s2')
+    check('Choose between overlapping code assignments',['s2','s2'],[p.get_attribute('[data-cite]','data-cite'),p.get_attribute('[data-remove]','data-remove')])
+    c('#adjust-ref')
+    c('#start-right')
+    check('Nudge across a joined emoji in one step','6',p.input_value('#ref-start'))
+    c('#start-right')
+    check('Nudge across a combining accent in one step','8',p.input_value('#ref-start'))
+    p.fill('#ref-start','4')
+    check('Block an endpoint inside a joined emoji',True,p.is_disabled('#ref-save'))
+    c('#start-left');c('#end-left')
+    check('Preview uses the corrected boundaries','👩‍💻éB',p.inner_text('#ref-preview mark'))
+    c('#ref-save')
+    check('Edited text focus matches preview','👩‍💻éB',p.locator('[data-focus]').evaluate_all('els=>els.map(e=>e.textContent).join("")'))
+    c('#btn-undo')
+    c('#clips')
+    check('Undo restores prior coded text',True,p.inner_text('#excerpts [data-link=s2]').endswith('👩‍💻éBC'))
+    c('#btn-redo')
+    check('Redo retains the reference identity',True,p.inner_text('#excerpts [data-link=s2]').endswith('👩‍💻éB'))
+    c('[data-excerpt-adjust=s1]')
+    p.fill('#ref-start','8');p.fill('#ref-end','10')
+    check('Prevent creating an identical assignment',True,p.is_disabled('#ref-save') and 'already applied' in p.inner_text('#ref-info'))
+    p.keyboard.press('Escape')
+    c('#read')
+    for width in [320,390,768,1024,1440]:
+        p.set_viewport_size(dict(width=width,height=810))
+        c('[data-refs="s1 s2"]');issues=no_overflow(p)
+        c('#adjust-ref');issues.extend(no_overflow(p))
+        if width==320:pic('adj-mobile')
+        p.keyboard.press('Escape')
+        c('#close-ref')
+        c('#coverage')
+        issues.extend(no_overflow(p))
+        if width==320:pic('cov-mobile')
+        c('[data-close-modal=coverage-view]')
+        check(f'Studio and dialogs fit at {width} px',[],issues)
+    def select_tail():
+        p.evaluate("""()=>{const el=[...document.querySelectorAll('#transcript-container [data-start]')].find(e=>e.textContent==='Another line.');window.getSelection().setBaseAndExtent(el.firstChild,0,el.firstChild,7);document.querySelector('#transcript-container').dispatchEvent(new MouseEvent('mouseup',{bubbles:true}))}""")
+        p.wait_for_selector('.studio-quick')
+    select_tail()
+    check('Recently used codes are unique and ordered',['x','y'],p.locator('[data-quick]').evaluate_all('els=>els.map(e=>e.dataset.quick)'))
+    pic('quick')
+    p.keyboard.press('2')
+    check('Digit shortcut applies the corresponding code','Child',p.get_attribute('[data-start="20"]','title'))
+    c('#btn-undo')
+    select_tail()
+    p.locator('[data-quick=x]').click()
+    check('Click recent code applies it','Main',p.get_attribute('[data-start="20"]','title'))
+    p.wait_for_function('document.getElementById("status").textContent.includes("Saved locally")')
+    p.reload()
+    c('#clips')
+    check('Corrected passage survives reloading the project',True,p.inner_text('#excerpts [data-link=s2]').endswith('👩‍💻éB'))
+    c('[data-excerpt-cite=s2]')
+    p.fill('#claim-title','A quote from the pilot')
+    c('#cite-form button[type=submit]')
+    check('Save a specific excerpt as finding evidence','👩‍💻éB',p.inner_text('.ev-row blockquote'))
+    c('.ev-source')
+    check('Evidence jumps to the exact source text','👩‍💻éB',p.locator('[data-focus]').evaluate_all('els=>els.map(e=>e.textContent).join("")'))
+    c('[data-refs="s1 s2"]')
+    p.select_option('#inspect-code','s2')
+    c('#adjust-ref');c('#end-right');c('#ref-save');c('#back-to-finding')
+    check('Changes in Studio flag the citation and keep the old quotation',True,'Passage changed' in p.inner_text('.ev-row .ev-issue') and p.inner_text('.ev-row blockquote')=='👩‍💻éB')
+    c('.ev-source')
+    c('[data-refs="s1 s2"]')
+    p.select_option('#inspect-code','s2')
+    c('[data-remove=s2]')
+    c('#back-to-finding')
+    check('Uncoding a cited passage leaves its evidence available and flagged',True,'Reference removed' in p.inner_text('.ev-row .ev-issue') and p.inner_text('.ev-row blockquote')=='👩‍💻éB')
+if __name__=='__main__':
+    with sync_playwright() as pw:
+        b=pw.chromium.launch(executable_path=os.getenv('CHROMIUM','/tmp/chromium' if Path('/tmp/chromium').exists() else None),args=['--no-sandbox'])
+        p=b.new_page(offline=True,viewport=dict(width=1440,height=900))
+        errors=[]
+        p.on('pageerror',lambda e:errors.append(e.message))
+        p.on('dialog',lambda d:d.accept())
+        p.set_default_timeout(14000)
+        p.goto(Path(sys.argv[1] if len(sys.argv)>1 else 'dist/QualiLab-Pro.html').resolve().as_uri())
+        suite(p)
+        check('No uncaught studio exceptions',[],errors)
+        b.close()
+    assert all(r['passed'] for r in results)
+    print('Studio checks',len(results))
+

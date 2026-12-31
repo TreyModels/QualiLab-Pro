@@ -1,0 +1,444 @@
+#app #guide {
+  width: min(952px, 95vw);
+  height: min(724px, 92dvh);
+  max-height: 96dvh;
+  overflow: hidden;
+  --gd-deep: #124840;
+  --gd-base: #536b6b;
+  --gd-line: #deebe7;
+}
+#guide .gd-frame {
+  display: grid;
+  height: 100%;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  overflow: hidden;
+}
+#guide .gd-head,
+#guide .gd-footer,
+#guide h2,
+#guide .gd-search,
+#guide .gd-index button,
+#guide .gd-brow,
+#guide .gd-step,
+#guide .gd-actions,
+#guide .gd-result,
+#guide .gd-progress,
+#guide .gd-finish,
+#guide .gd-finish button,
+#guide .gd-footer button,
+#guide .gd-footer span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#guide .gd-head {
+  padding: 14px 19px;
+  gap: 17px;
+  border-bottom: 1px solid var(--gd-line);
+}
+#guide h2 {
+  font-size: 19px;
+  font-weight: 680;
+  letter-spacing: -0.5px;
+  margin-right: auto;
+}
+#guide h2 svg {
+  color: var(--accent);
+  width: 23px;
+  height: 23px;
+}
+#guide .gd-search {
+  border: 1px solid #d6e2de;
+  background: #f7f9f9;
+  flex: 0 1 326px;
+  border-radius: 9px;
+  color: var(--gd-base);
+  padding: 9px 11px;
+  font-size: 13px;
+}
+#guide .gd-search:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px #d9f4e9;
+}
+#guide .gd-search input {
+  background: none;
+  flex: 1;
+  outline: none;
+  color: var(--ink);
+}
+#guide .gd-search input::placeholder {
+  color: #607876;
+}
+#guide .gd-close {
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  width: 34px;
+  height: 34px;
+  flex: none;
+}
+#guide .gd-close:hover {
+  background: #eaf5f1;
+}
+#guide .gd-close svg {
+  width: 21px;
+  height: 21px;
+}
+#guide .gd-body {
+  display: grid;
+  grid-template-columns: 223px minmax(0, 1fr);
+  min-height: 0;
+}
+#guide .gd-index {
+  background: #f6f9f8;
+  border-right: 1px solid var(--gd-line);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 14px 10px;
+}
+#guide .gd-index button {
+  padding: 11px 12px;
+  color: #355150;
+  line-height: 1.25;
+  font-size: 13px;
+  font-weight: 530;
+  border-radius: 8px;
+  text-align: left;
+  width: 100%;
+  margin-bottom: 2px;
+}
+#guide .gd-index button[aria-current],
+#guide .gd-index button:hover {
+  background: #dcefe9;
+  color: #00624f;
+}
+#guide .gd-index button[aria-current] {
+  font-weight: 680;
+}
+#guide .gd-smalllabel {
+  display: none;
+}
+#guide .gd-page {
+  padding: 27px 34px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  outline: none;
+  min-width: 0;
+}
+#guide .gd-brow {
+  font-weight: 680;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.15px;
+  color: #157765;
+  margin: 0 0 10px;
+}
+#guide .gd-brow svg {
+  width: 18px;
+  height: 18px;
+}
+#guide h3 {
+  font-size: clamp(22px, 2.8vw, 29px);
+  font-weight: 680;
+  letter-spacing: -0.85px;
+  line-height: 1.18;
+}
+#guide .gd-page p,
+#guide .gd-page dd {
+  font-size: 14px;
+  color: #465e5c;
+  line-height: 1.54;
+  margin: 7px 0 0;
+}
+#guide .gd-page .gd-lead {
+  max-width: 580px;
+  margin-bottom: 17px;
+}
+#guide .gd-actions {
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 11px 0 2px;
+}
+#guide .gd-actions button {
+  min-height: 35px;
+  font-size: 12.5px;
+}
+#guide .gd-actions .primary {
+  color: white;
+}
+#guide .gd-progress {
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: #45645e;
+}
+#guide .gd-track {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 4px;
+  margin: 7px 0 13px;
+}
+#guide .gd-track span {
+  height: 5px;
+  border-radius: 2px;
+  background: #e2ebe9;
+}
+#guide .gd-track .gd-done,
+#guide .gd-number.gd-done {
+  background: #148469;
+  color: white;
+}
+#guide .gd-steps {
+  list-style: none;
+}
+#guide .gd-steps li {
+  border-top: 1px solid var(--gd-line);
+}
+#guide .gd-step {
+  width: 100%;
+  padding: 9px 2px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 610;
+  line-height: 1.32;
+}
+#guide .gd-step:disabled {
+  opacity: 1;
+  color: #657575;
+}
+#guide .gd-step[aria-current] {
+  color: #086951;
+}
+#guide .gd-step[aria-current] .gd-number:not(.gd-done) {
+  background: #c7f0de;
+  color: #005f47;
+}
+#guide .gd-number,
+#guide .gd-list dt span {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  color: #486260;
+  background: #eaf0ef;
+  font-size: 12px;
+  font-weight: 650;
+}
+#guide .gd-number svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 2.4;
+}
+#guide .gd-chevron {
+  margin-left: auto;
+}
+#guide .gd-step:disabled .gd-chevron {
+  visibility: hidden;
+}
+#guide .gd-step[aria-current] .gd-chevron {
+  transform: rotate(90deg);
+}
+#guide .gd-task {
+  padding: 0 18px 12px 35px;
+}
+#guide .gd-task p {
+  margin: 0;
+  font-size: 13.5px;
+}
+#guide .gd-task blockquote {
+  margin: 8px 0;
+  background: #eff8f5;
+  color: #25534a;
+  border-left: 3px solid #70bfaa;
+  padding: 8px 11px;
+  border-radius: 0 7px 7px 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+#guide .gd-finish {
+  padding: 12px;
+  background: #e9f8f2;
+  border-radius: 8px;
+  color: #116749;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+#guide .gd-finish button {
+  font-weight: 650;
+}
+#guide dl {
+  margin: 17px 0;
+}
+#guide dl > div {
+  border-top: 1px solid var(--gd-line);
+  padding: 14px 0;
+}
+#guide .gd-list dt {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 650;
+}
+#guide .gd-list dt span {
+  color: #006855;
+  background: #e1f4ed;
+}
+#guide .gd-list dd {
+  padding-left: 32px;
+}
+#guide .gd-keys > div {
+  display: grid;
+  grid-template-columns: 125px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+#guide .gd-keys dd {
+  margin: 0;
+}
+#guide kbd {
+  background: #f6f9f8;
+  padding: 3px 6px;
+  white-space: nowrap;
+  display: inline-block;
+  border: 1px solid #d6e3df;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 12px;
+}
+#guide .gd-result {
+  border-bottom: 1px solid var(--gd-line);
+  padding: 14px 4px;
+  text-align: left;
+  line-height: 1.45;
+  width: 100%;
+}
+#guide .gd-result > span {
+  flex: 1;
+}
+#guide .gd-result > span span {
+  display: block;
+  color: #47645f;
+  font-size: 13px;
+  margin-top: 4px;
+}
+#guide .gd-result > svg:first-child {
+  align-self: flex-start;
+  margin-top: 2px;
+  color: var(--accent);
+}
+#guide .gd-footer {
+  padding: 10px 20px;
+  border-top: 1px solid var(--gd-line);
+  justify-content: space-between;
+  color: #556d6a;
+  font-size: 12px;
+}
+#guide .gd-footer button {
+  color: #056952;
+  font-weight: 580;
+  gap: 3px;
+  min-height: 27px;
+}
+@media (max-width: 740px) {
+  #app #guide {
+    max-width: 100vw;
+    width: 100vw;
+    max-height: 100dvh;
+    height: 100dvh;
+    border: none;
+    border-radius: 0;
+  }
+  #guide .gd-head {
+    padding: 10px 16px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 7px;
+  }
+  #guide .gd-search {
+    grid-row: 2;
+    grid-column: 1/-1;
+    font-size: 16px;
+  }
+  #guide .gd-search input::placeholder {
+    font-size: 14px;
+  }
+  #guide .gd-body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  #guide .gd-index {
+    border-bottom: 1px solid var(--gd-line);
+    border-right: none;
+    padding: 8px 16px;
+  }
+  #guide .gd-index nav {
+    display: none;
+  }
+  #guide .gd-smalllabel {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 13px;
+    color: #455f5b;
+  }
+  #guide .gd-smalllabel select {
+    border-radius: 6px;
+    flex: 1;
+    min-height: 35px;
+    padding: 6px 8px;
+    border: 1px solid #ccded7;
+    background: #fff;
+    color: #0b5949;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  #guide .gd-page {
+    padding: 18px 16px;
+  }
+  #guide .gd-task {
+    padding: 0 0 12px 0;
+  }
+  #guide .gd-step {
+    min-height: 45px;
+  }
+  #guide .gd-list dd {
+    padding: 0;
+  }
+  #guide .gd-actions button {
+    min-height: 42px;
+  }
+  #guide .gd-keys > div {
+    grid-template-columns: 110px 1fr;
+  }
+  #guide .gd-footer {
+    padding: 7px 15px max(7px, env(safe-area-inset-bottom));
+  }
+  #guide .gd-footer button {
+    min-height: 32px;
+  }
+  #guide .gd-footer span {
+    display: none;
+  }
+}
+@media (max-height: 525px) {
+  #guide .gd-head {
+    display: flex;
+    padding: 5px 13px;
+  }
+  #guide h2 {
+    display: none;
+  }
+  #guide .gd-search {
+    flex: 1;
+    padding: 6px;
+  }
+  #guide .gd-page {
+    padding-top: 12px;
+  }
+  #guide .gd-footer {
+    padding: 3px 13px;
+  }
+}

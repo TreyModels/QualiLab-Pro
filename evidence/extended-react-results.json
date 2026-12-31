@@ -1,0 +1,134 @@
+[
+  {
+    "name": "Scoped direct references",
+    "expected": 2,
+    "actual": 2,
+    "passed": true
+  },
+  {
+    "name": "Unscoped direct references",
+    "expected": 9,
+    "actual": 9,
+    "passed": true
+  },
+  {
+    "name": "Saved scope restored",
+    "expected": 2,
+    "actual": 2,
+    "passed": true
+  },
+  {
+    "name": "Strict overlap only",
+    "expected": 1,
+    "actual": 1,
+    "passed": true
+  },
+  {
+    "name": "Frequency table remote",
+    "expected": 7,
+    "actual": 7,
+    "passed": true
+  },
+  {
+    "name": "Character match",
+    "expected": "100.0%",
+    "actual": "100.0%",
+    "passed": true
+  },
+  {
+    "name": "UTF-16 B units",
+    "expected": 2280,
+    "actual": 2280,
+    "passed": true
+  },
+  {
+    "name": "Scope protects imported intervals",
+    "expected": 305,
+    "actual": 305,
+    "passed": true
+  },
+  {
+    "name": "Framework summary CSV",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Reload interval ratings",
+    "expected": "100.0%",
+    "actual": "100.0%",
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow queries matrix",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow queries irr",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow queries frequency",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow queries kwic",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow queries boolean",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow visuals map",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow visuals treemap",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow visuals compare",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow visuals cluster",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow visuals cloud",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow framework ",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Mobile no overflow autocode ",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  }
+]

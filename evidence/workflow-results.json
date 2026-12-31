@@ -1,0 +1,210 @@
+[
+  {
+    "name": "In vivo keeps the exact words selected by mouse",
+    "expected": "Useful time",
+    "actual": "Useful time",
+    "passed": true
+  },
+  {
+    "name": "In vivo creates the code and range together",
+    "expected": [
+      0,
+      11,
+      true
+    ],
+    "actual": [
+      0,
+      11,
+      true
+    ],
+    "passed": true
+  },
+  {
+    "name": "One action applies two whole-source codes",
+    "expected": [
+      "c0",
+      "c2"
+    ],
+    "actual": [
+      "c0",
+      "c2"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Merge reparents descendants and removes identical references",
+    "expected": [
+      "c2",
+      2,
+      false
+    ],
+    "actual": [
+      "c2",
+      2,
+      false
+    ],
+    "passed": true
+  },
+  {
+    "name": "Undo restores the full pre-merge tree",
+    "expected": 6,
+    "actual": 6,
+    "passed": true
+  },
+  {
+    "name": "Redo reapplies merge",
+    "expected": 5,
+    "actual": 5,
+    "passed": true
+  },
+  {
+    "name": "Codebook IDs and XML remain stable across reload",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "QDC round trip retains three levels, definitions and colors",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Duplicate QDC identifiers are blocked",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "QDC gives notice before dropping restrictions and sets",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "QDC normalizes braced identifiers and short colors",
+    "expected": [
+      "#aabbcc",
+      "41111111-abcd-4eef-bedf-123456789012",
+      "River & 石",
+      "α < β"
+    ],
+    "actual": [
+      "#aabbcc",
+      "41111111-abcd-4eef-bedf-123456789012",
+      "River & 石",
+      "α < β"
+    ],
+    "passed": true
+  },
+  {
+    "name": "RIS preserves authors, wrapped abstracts and entry boundaries",
+    "expected": [
+      "A, B",
+      "Wrapped abstract",
+      "Second",
+      "2012"
+    ],
+    "actual": [
+      "A, B",
+      "Wrapped abstract",
+      "Second",
+      "2012"
+    ],
+    "passed": true
+  },
+  {
+    "name": "DOCX extracts both Unicode paragraphs",
+    "expected": [
+      "Transcript 试验",
+      "Second line"
+    ],
+    "actual": [
+      "Transcript 试验",
+      "Second line"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Matrix row shares and absolute totals",
+    "expected": [
+      "33.3%",
+      "3",
+      "0.0%"
+    ],
+    "actual": [
+      "33.3%",
+      "3",
+      "0.0%"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Matrix row percentages in CSV",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Matrix column shares and absolute totals",
+    "expected": [
+      "50.0%",
+      "3",
+      "0.0%"
+    ],
+    "actual": [
+      "50.0%",
+      "3",
+      "0.0%"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Matrix column percentages in CSV",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Import the maximum supported QDC depth",
+    "expected": 100,
+    "actual": 100,
+    "passed": true
+  },
+  {
+    "name": "Reject deeper hierarchies before committing",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Compare incoming identifiers without regard to letter case",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Reject a codebook with internally duplicated identifiers",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Touch selects and codes a complete sentence",
+    "expected": "c_flex",
+    "actual": "c_flex",
+    "passed": true
+  },
+  {
+    "name": "Blocked browser storage prompts a backup",
+    "expected": "Unsaved · Export now",
+    "actual": "Unsaved · Export now",
+    "passed": true
+  },
+  {
+    "name": "Backup download still works with both stores disabled",
+    "expected": 4,
+    "actual": 4,
+    "passed": true
+  }
+]

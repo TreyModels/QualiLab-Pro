@@ -1,0 +1,515 @@
+.viz {
+  --vz-line: #dce6e3;
+  --vz-ink: #1b3436;
+  --vz-soft: #f5f9f8;
+  --vz-brand: #087864;
+  color: var(--vz-ink);
+}
+.viz .tabs button,
+.viz-title,
+.viz-actions,
+.viz-controls,
+.viz-controls label,
+.viz-links,
+.viz-links > div,
+.viz-links button,
+.viz-trail,
+.viz-compare button,
+.viz-selectors,
+.viz-tree button,
+.viz-form {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.viz .tabs,
+.viz-title,
+.viz-actions,
+.viz-controls,
+.viz-links,
+.viz-trail,
+.viz-form {
+  flex-wrap: wrap;
+}
+.viz .tabs {
+  margin-bottom: 16px;
+}
+.viz .panel {
+  padding: 0;
+  overflow: hidden;
+}
+.viz-title,
+.viz-two,
+.viz-hierarchy,
+.viz-compare,
+.viz-form,
+.viz-evidence {
+  padding: 22px;
+}
+.viz-title {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--vz-line);
+}
+.viz-title h2,
+.viz h3 {
+  margin: 0;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.viz-title h2 {
+  font-size: 18px;
+  letter-spacing: -0.45px;
+}
+.viz h3 {
+  font-size: 14px;
+  letter-spacing: -0.2px;
+}
+.viz p.muted {
+  margin: 5px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #627574;
+}
+.viz-actions > * {
+  flex-shrink: 0;
+}
+.viz-dot {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 2px;
+}
+.viz-evidence h3 .viz-dot {
+  margin-right: 8px;
+}
+.viz-empty {
+  padding: 30px 12px;
+  text-align: center;
+  font-size: 13px;
+}
+.viz-controls {
+  gap: 16px;
+  padding: 13px 22px;
+  background: var(--vz-soft);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+.viz-controls label {
+  gap: 6px;
+}
+.viz-controls input[type="checkbox"] {
+  accent-color: var(--vz-brand);
+}
+.viz-controls input[type="number"] {
+  width: 58px;
+  background: white;
+  border: 1px solid #cbd8d6;
+  text-align: center;
+  border-radius: 6px;
+  padding: 4px;
+  font-size: 13px;
+}
+.viz-controls .field {
+  width: auto;
+}
+.viz-controls .muted {
+  margin-left: auto;
+}
+.viz-dash {
+  width: 28px;
+  border-top: 2px dashed #a1b8bc;
+  margin-right: -9px;
+}
+.viz-map {
+  width: 100%;
+  background: radial-gradient(#dce5e3 0.85px, transparent 0.9px) 0 0/18px 18px;
+  overflow: auto;
+  max-height: 68vh;
+  min-height: 210px;
+}
+.viz svg {
+  max-width: none;
+  display: block;
+}
+.viz .map-node {
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+}
+.viz .map-node:active {
+  cursor: grabbing;
+}
+.viz .map-node:hover rect:first-of-type,
+.viz .map-node:focus-visible rect:first-of-type {
+  stroke: var(--vz-brand);
+  stroke-width: 2px;
+}
+.viz-links {
+  padding: 16px 22px;
+  border-top: 1px solid var(--vz-line);
+}
+.viz-links > div {
+  padding: 6px 7px 6px 11px;
+  border-radius: 7px;
+  gap: 8px;
+  color: var(--vz-brand);
+  background: #edf7f4;
+  font-size: 12px;
+  line-height: 1.5;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.viz-links svg,
+.viz-links button {
+  flex-shrink: 0;
+}
+.viz-links b {
+  font-weight: 560;
+  color: var(--vz-ink);
+}
+.viz-links button {
+  padding: 3px;
+  color: #477770;
+}
+.viz-links button:hover {
+  color: #b44646;
+}
+.viz-form {
+  align-items: flex-end;
+  border-bottom: 1px solid var(--vz-line);
+  gap: 10px;
+}
+.viz-form label {
+  font-size: 12px;
+  font-weight: 550;
+  flex: 1 1 155px;
+  min-width: 0;
+}
+.viz-form .field {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 450;
+}
+.viz-two,
+.viz-hierarchy,
+.viz-compare,
+.viz-quotes {
+  display: grid;
+  gap: 24px;
+}
+.viz-two {
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
+}
+.viz-hierarchy {
+  grid-template-columns: minmax(0, 2fr) minmax(210px, 1fr);
+}
+.viz-compare {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.viz-quotes {
+  grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+.viz-two > div,
+.viz-hierarchy > div,
+.viz-compare > div,
+.viz-quotes > * {
+  min-width: 0;
+}
+.viz-clip {
+  overflow: auto;
+  max-height: 520px;
+  margin-top: 12px;
+}
+.viz-clip table {
+  border-spacing: 2px;
+  border-collapse: separate;
+  width: 100%;
+  font-size: 12px;
+  text-align: center;
+}
+.viz-clip th {
+  background: white;
+  position: sticky;
+  white-space: nowrap;
+  top: 0;
+  font-weight: 600;
+  padding: 9px 7px;
+  z-index: 1;
+}
+.viz-clip tbody th {
+  text-align: left;
+  left: 0;
+  top: auto;
+}
+.viz-clip thead th:first-child {
+  left: 0;
+  z-index: 2;
+}
+.viz-clip td {
+  padding: 0;
+  min-width: 54px;
+}
+.viz-clip td button {
+  padding: 12px 7px;
+  width: 100%;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  border-radius: 5px;
+}
+.viz-clip td button:disabled {
+  opacity: 1;
+}
+.viz-clip td button:not(:disabled):hover {
+  outline: 1px solid var(--vz-brand);
+}
+.viz-trail {
+  font-size: 13px;
+  font-weight: 550;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+.viz-trail button {
+  color: var(--vz-brand);
+  overflow-wrap: anywhere;
+}
+.viz-tiles {
+  position: relative;
+  width: 100%;
+  height: 355px;
+}
+.viz-tiles button {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  overflow: hidden;
+  text-align: left;
+  border: 2px solid white;
+  border-radius: 9px;
+}
+.viz-tiles button:hover {
+  filter: brightness(0.93);
+}
+.viz-tiles button b,
+.viz-tiles button strong {
+  display: block;
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.viz-tiles button strong {
+  font-size: 22px;
+  padding-top: 0;
+}
+.viz-tree,
+.viz-compare > div {
+  border: 1px solid var(--vz-line);
+  border-radius: 10px;
+  padding: 11px;
+  max-height: 420px;
+  overflow: auto;
+}
+.viz-tree h3,
+.viz-compare h3 {
+  padding: 6px 8px 13px;
+}
+.viz-tree button,
+.viz-compare button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: left;
+  line-height: 1.45;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.viz-tree button b,
+.viz-compare button b {
+  margin-left: auto;
+  font-size: 12px;
+  color: #446763;
+  white-space: nowrap;
+}
+.viz-tree .active,
+.viz-tree button:hover,
+.viz-compare button:hover,
+.viz-quotes button:hover {
+  background: #e5f3ef;
+}
+.viz-selectors {
+  gap: 14px;
+  padding: 16px 22px;
+  background: var(--vz-soft);
+}
+.viz-selectors select {
+  min-width: 0;
+  flex: 1;
+  margin: 0;
+  max-width: 385px;
+}
+.viz-compare > div:nth-child(2) {
+  background: var(--vz-soft);
+}
+.viz-evidence {
+  border-top: 1px solid var(--vz-line);
+}
+.viz-quotes button {
+  padding: 15px;
+  border-radius: 8px;
+  background: var(--vz-soft);
+  text-align: left;
+  color: var(--vz-ink);
+  line-height: 1.5;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.viz-quotes b {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--vz-brand);
+  margin-bottom: 6px;
+}
+.viz-quotes span {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.viz .viz-two .viz-controls {
+  margin: 14px 0 0;
+  gap: 12px;
+  border-radius: 8px;
+  padding: 12px;
+}
+.viz #word-cloud-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  padding: 20px 4px;
+}
+.viz #word-cloud-box button {
+  font-weight: 630;
+  letter-spacing: -0.6px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.viz #word-cloud-box button:hover {
+  text-decoration: underline;
+}
+.viz #word-cloud-box sup {
+  font-size: 10px;
+  margin-left: 3px;
+  font-weight: 560;
+  vertical-align: super;
+}
+.viz #code-freq-chart {
+  max-height: 500px;
+  overflow: auto;
+  margin-top: 12px;
+}
+.viz #code-freq-chart button {
+  display: grid;
+  grid-template-columns: 38% 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 11px 6px;
+  width: 100%;
+  font-size: 13px;
+  color: var(--vz-ink);
+}
+.viz #code-freq-chart button:hover {
+  background: var(--vz-soft);
+}
+.viz #code-freq-chart span {
+  text-align: right;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+.viz #code-freq-chart b {
+  min-width: 25px;
+  text-align: right;
+  font-size: 12px;
+}
+.viz #code-freq-chart i {
+  height: 14px;
+  display: block;
+  background: #f1f5f4;
+  border-radius: 4px;
+}
+@media (max-width: 1000px) {
+  .viz-two,
+  .viz-hierarchy {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .viz-compare {
+    gap: 10px;
+  }
+  .viz-compare > div {
+    padding: 6px;
+  }
+}
+@media (max-width: 700px) {
+  .viz .tabs button svg {
+    display: none;
+  }
+  .viz .tabs {
+    gap: 4px;
+  }
+  .viz .tabs button {
+    font-size: 12px;
+    padding: 9px;
+  }
+  .viz .viz-controls,
+  .viz-title,
+  .viz-two,
+  .viz-hierarchy,
+  .viz-compare,
+  .viz-links,
+  .viz-form,
+  .viz-evidence,
+  .viz-selectors {
+    padding: 14px;
+  }
+  .viz .viz-controls {
+    gap: 9px;
+  }
+  .viz .viz-controls label {
+    flex-wrap: wrap;
+  }
+  .viz-links > div {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .viz-dash {
+    display: none;
+  }
+  .viz-selectors {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+  .viz-selectors .muted {
+    display: none;
+  }
+  .viz-compare {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .viz-links button {
+    margin-left: auto;
+  }
+}

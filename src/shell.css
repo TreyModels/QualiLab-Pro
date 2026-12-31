@@ -1,0 +1,141 @@
+#guide-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: #086d5a;
+  background: #e9f5f1;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 640;
+  padding: 9px 12px;
+  flex-shrink: 0;
+}
+#guide-top:hover {
+  background: #d5ece5;
+}
+#top #find,
+#top #btn-open-import,
+#top #exports,
+#top #mobile-more {
+  flex-shrink: 0;
+}
+@media (max-width: 1050px) {
+  #guide-top span {
+    display: none;
+  }
+  #guide-top {
+    padding: 8px;
+  }
+}
+@media (max-width: 380px) {
+  #top {
+    gap: 3px;
+  }
+  #btn-open-projects {
+    gap: 3px;
+  }
+  #guide-top {
+    padding: 7px;
+  }
+}
+
+.cross-options {
+  font-size: 13px;
+  gap: 14px;
+  margin: 10px 0;
+}
+#cross-search {
+  border-radius: 8px;
+  border: 1px solid #d6dfdf;
+  background: white;
+  padding: 9px 11px;
+  max-width: 100%;
+}
+.cross-tips {
+  margin: 12px 0 18px;
+  max-width: 960px;
+}
+.cross-group {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+.cross-quote {
+  flex: 1;
+  text-align: left;
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+.cross-quote span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 620;
+  color: #08735f;
+}
+#cross-grid .matrix-cell:disabled {
+  opacity: 1;
+  color: #7b898d;
+}
+#cross-grid td:first-child .spot {
+  display: inline-block;
+  margin-right: 8px;
+}
+#cross-grid td,
+#cross-grid th {
+  min-width: 96px;
+}
+#cross-grid td:first-child,
+#cross-grid th:first-child {
+  min-width: 160px;
+}
+#cross-grid td:nth-child(n + 2) {
+  padding: 3px;
+}
+@media (max-width: 500px) {
+  #cross-grid td:first-child,
+  #cross-grid th:first-child {
+    min-width: 102px;
+    max-width: 116px;
+    font-size: 12px;
+  }
+  #cross-grid td,
+  #cross-grid th {
+    min-width: 78px;
+  }
+  #cross-codes .heading .row select {
+    max-width: calc(100% - 88px);
+  }
+  #cross-codes .heading > .row {
+    width: 100%;
+  }
+  #cross-grid .matrix-cell {
+    min-height: 40px;
+  }
+}
+#view-findings .ev-search input[type="search"] {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  min-height: 18px;
+}
+#guide #download-guide {
+  flex-shrink: 0;
+  gap: 6px;
+}
+@media (max-width: 480px) {
+  #guide #download-guide {
+    font-size: 11px;
+  }
+  #guide #guide-here {
+    font-size: 11px;
+    text-align: left;
+  }
+}
+#cross-grid th:not(:first-child) {
+  min-width: 106px;
+}

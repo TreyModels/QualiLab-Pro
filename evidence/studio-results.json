@@ -1,0 +1,262 @@
+[
+  {
+    "name": "All four demo sources in coverage",
+    "expected": 4,
+    "actual": 4,
+    "passed": true
+  },
+  {
+    "name": "Select a specific passage for a finding",
+    "expected": 1,
+    "actual": 1,
+    "passed": true
+  },
+  {
+    "name": "Expand to sentence",
+    "expected": "Maya: Honestly, my uninterrupted deep work blocks have doubled.",
+    "actual": "Maya: Honestly, my uninterrupted deep work blocks have doubled.",
+    "passed": true
+  },
+  {
+    "name": "Expand to paragraph",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Reset restores the exact original text",
+    "expected": "my uninterrupted deep work blocks have doubled",
+    "actual": "my uninterrupted deep work blocks have doubled",
+    "passed": true
+  },
+  {
+    "name": "Filter sources with no references",
+    "expected": [
+      "b"
+    ],
+    "actual": [
+      "b"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Union of overlapping ranges counts each unit once",
+    "expected": "3 references · 10 of 33 units coded",
+    "actual": "3 references · 10 of 33 units coded",
+    "passed": true
+  },
+  {
+    "name": "Sort by lowest coverage",
+    "expected": [
+      "b",
+      "a"
+    ],
+    "actual": [
+      "b",
+      "a"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Parent includes child code by default",
+    "expected": "3 references · 10 of 33 units coded",
+    "actual": "3 references · 10 of 33 units coded",
+    "passed": true
+  },
+  {
+    "name": "Exclude child codes from totals",
+    "expected": "2 references · 10 of 33 units coded",
+    "actual": "2 references · 10 of 33 units coded",
+    "passed": true
+  },
+  {
+    "name": "Filter by a child code",
+    "expected": "1 reference · 9 of 33 units coded",
+    "actual": "1 reference · 9 of 33 units coded",
+    "passed": true
+  },
+  {
+    "name": "Coverage CSV matches filter, order and original IDs",
+    "expected": [
+      [
+        "b",
+        "y",
+        "0"
+      ],
+      [
+        "a",
+        "y",
+        "9"
+      ]
+    ],
+    "actual": [
+      [
+        "b",
+        "y",
+        "0"
+      ],
+      [
+        "a",
+        "y",
+        "9"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "name": "Open uncoded material in context",
+    "expected": "Untouched.",
+    "actual": "Untouched.",
+    "passed": true
+  },
+  {
+    "name": "Choose between overlapping code assignments",
+    "expected": [
+      "s2",
+      "s2"
+    ],
+    "actual": [
+      "s2",
+      "s2"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Nudge across a joined emoji in one step",
+    "expected": "6",
+    "actual": "6",
+    "passed": true
+  },
+  {
+    "name": "Nudge across a combining accent in one step",
+    "expected": "8",
+    "actual": "8",
+    "passed": true
+  },
+  {
+    "name": "Block an endpoint inside a joined emoji",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Preview uses the corrected boundaries",
+    "expected": "👩‍💻éB",
+    "actual": "👩‍💻éB",
+    "passed": true
+  },
+  {
+    "name": "Edited text focus matches preview",
+    "expected": "👩‍💻éB",
+    "actual": "👩‍💻éB",
+    "passed": true
+  },
+  {
+    "name": "Undo restores prior coded text",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Redo retains the reference identity",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Prevent creating an identical assignment",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Studio and dialogs fit at 320 px",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Studio and dialogs fit at 390 px",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Studio and dialogs fit at 768 px",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Studio and dialogs fit at 1024 px",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Studio and dialogs fit at 1440 px",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Recently used codes are unique and ordered",
+    "expected": [
+      "x",
+      "y"
+    ],
+    "actual": [
+      "x",
+      "y"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Digit shortcut applies the corresponding code",
+    "expected": "Child",
+    "actual": "Child",
+    "passed": true
+  },
+  {
+    "name": "Click recent code applies it",
+    "expected": "Main",
+    "actual": "Main",
+    "passed": true
+  },
+  {
+    "name": "Corrected passage survives reloading the project",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Save a specific excerpt as finding evidence",
+    "expected": "👩‍💻éB",
+    "actual": "👩‍💻éB",
+    "passed": true
+  },
+  {
+    "name": "Evidence jumps to the exact source text",
+    "expected": "👩‍💻éB",
+    "actual": "👩‍💻éB",
+    "passed": true
+  },
+  {
+    "name": "Changes in Studio flag the citation and keep the old quotation",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Uncoding a cited passage leaves its evidence available and flagged",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "No uncaught studio exceptions",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "case": "stale_tab",
+    "result": "fail",
+    "reason": "Opening a different source in stale tab deleted a saved source in main tab after reload",
+    "seconds": 2.3,
+    "errors": []
+  },
+  {
+    "case": "snapshots_independent",
+    "result": "fail",
+    "reason": "Undo of prior document import also removed a later recovery snapshot",
+    "seconds": 0.87,
+    "errors": []
+  },
+  {
+    "case": "csv_unquoted",
+    "result": "fail",
+    "reason": "Header CSV accepted unquoted comma then dropped everything after the comma",
+    "seconds": 0.73,
+    "errors": []
+  },
+  {
+    "case": "legacy_reset",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.4,
+    "errors": []
+  },
+  {
+    "case": "code_memo_rename",
+    "result": "fail",
+    "reason": "Memo still points to old code label after rename. No saved codeId.",
+    "seconds": 1.5,
+    "errors": []
+  },
+  {
+    "case": "doc_memo_edit",
+    "result": "fail",
+    "reason": "Editing document memo changed link label to Passage \u00b7 P01 \u2014 Maya Chen even though no passage selected",
+    "seconds": 1.8,
+    "errors": []
+  },
+  {
+    "case": "csv_multiline",
+    "result": "pass",
+    "reason": "",
+    "seconds": 0.74,
+    "errors": []
+  },
+  {
+    "case": "crlf_backup",
+    "result": "fail",
+    "reason": "CRLF import changed linebreaks 'A\\n\\nB\\n\\nCC'",
+    "seconds": 0.89,
+    "errors": []
+  },
+  {
+    "case": "three_level_markdown",
+    "result": "fail",
+    "reason": "Markdown codebook drops grandchild code",
+    "seconds": 1.67,
+    "errors": []
+  },
+  {
+    "case": "malformed_backup",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.61,
+    "errors": []
+  },
+  {
+    "case": "unicode_selection",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.56,
+    "errors": []
+  },
+  {
+    "case": "stale_selected_source",
+    "result": "pass",
+    "reason": "",
+    "seconds": 0.88,
+    "errors": []
+  },
+  {
+    "case": "restore_reload",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.84,
+    "errors": []
+  },
+  {
+    "case": "delete_undo",
+    "result": "pass",
+    "reason": "",
+    "seconds": 0.96,
+    "errors": []
+  },
+  {
+    "case": "export_round_trip",
+    "result": "pass",
+    "reason": "",
+    "seconds": 4.01,
+    "errors": []
+  },
+  {
+    "case": "qdc_export",
+    "result": "fail",
+    "reason": "QDC GUID changes on every export",
+    "seconds": 1.53,
+    "errors": []
+  },
+  {
+    "case": "over_quota_local",
+    "result": "pass",
+    "reason": "",
+    "seconds": 14.24,
+    "errors": []
+  },
+  {
+    "case": "codebook_remove",
+    "result": "fail",
+    "reason": "Deleted code retains old coderB ratings",
+    "seconds": 1.46,
+    "errors": []
+  }
+]

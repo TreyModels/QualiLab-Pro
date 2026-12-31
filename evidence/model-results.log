@@ -1,0 +1,36 @@
+
+> qualilab-pro@6.0.0 test
+> node --test test/*.test.mjs
+
+PASS Three level hierarchy
+PASS role matrix total
+PASS mode matrix total
+PASS tenure matrix total
+PASS Direct totals
+PASS Boolean AND
+PASS Boolean NOT
+PASS Boolean OR
+PASS Boolean NEAR
+PASS Boolean OVERLAP
+PASS Avoid matching same passage
+PASS Search Slack true true
+PASS Search slack true false
+PASS Search slack false false
+PASS Search C++ true false
+PASS Search 远程 true false
+PASS Search éléphant true false
+PASS Unicode words intact
+18 fixed model cases and 300 randomized Boolean query comparisons passed.
+✔ test/check-model.test.mjs (744.225741ms)
+500 seeded datasets passed. Shared sources, cases, overlaps and one-source exclusions were checked against direct enumeration.
+✔ test/intersections.test.mjs (716.470733ms)
+PASS fixed fixture, missing ratings, constant results, exact scopes, ambiguous matches, 1000 interval unions with independent per-unit kappa and alpha checks.
+✔ test/verify.test.mjs (648.033444ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 759.555874

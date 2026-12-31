@@ -1,0 +1,489 @@
+[
+  {
+    "name": "Input spans retained",
+    "expected": 9,
+    "actual": 9,
+    "passed": true
+  },
+  {
+    "name": "Docs by direct codes",
+    "expected": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "actual": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "name": "Docs by parent incl descendant",
+    "expected": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        5
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "actual": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        5
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "name": "Child direct references",
+    "expected": [
+      3,
+      1
+    ],
+    "actual": [
+      3,
+      1
+    ],
+    "passed": true
+  },
+  {
+    "name": "mode totals include all 9 references",
+    "expected": 9,
+    "actual": 8,
+    "passed": false
+  },
+  {
+    "name": "role totals include all 9 references",
+    "expected": 9,
+    "actual": 8,
+    "passed": false
+  },
+  {
+    "name": "tenure totals include all 9 references",
+    "expected": 9,
+    "actual": 8,
+    "passed": false
+  },
+  {
+    "name": "AND docs (near gap <120)",
+    "expected": [
+      0,
+      4,
+      5
+    ],
+    "actual": [
+      0,
+      4,
+      5
+    ],
+    "passed": true
+  },
+  {
+    "name": "OR docs (near gap <120)",
+    "expected": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "actual": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "passed": true
+  },
+  {
+    "name": "NOT docs (near gap <120)",
+    "expected": [
+      2,
+      3
+    ],
+    "actual": [
+      2,
+      3
+    ],
+    "passed": true
+  },
+  {
+    "name": "OVERLAP docs (near gap <120)",
+    "expected": [
+      0,
+      4,
+      5
+    ],
+    "actual": [
+      0,
+      4
+    ],
+    "passed": false
+  },
+  {
+    "name": "NEAR avoids counting same reference against itself",
+    "expected": 0,
+    "actual": 4,
+    "passed": false
+  },
+  {
+    "name": "KWIC C++",
+    "expected": 2,
+    "actual": 2,
+    "passed": true
+  },
+  {
+    "name": "KWIC 中文",
+    "expected": 1,
+    "actual": 1,
+    "passed": true
+  },
+  {
+    "name": "KWIC remote",
+    "expected": 7,
+    "actual": 7,
+    "passed": true
+  },
+  {
+    "name": "KWIC Athena",
+    "expected": 1,
+    "actual": 1,
+    "passed": true
+  },
+  {
+    "name": "KWIC NOT-HERE",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "name": "Selective keyword adds 6",
+    "expected": 15,
+    "actual": 15,
+    "passed": true
+  },
+  {
+    "name": "Undo removes 6",
+    "expected": 9,
+    "actual": 9,
+    "passed": true
+  },
+  {
+    "name": "Rated count excludes missing",
+    "expected": "23 of 35 pairs rated",
+    "actual": "23 of 35 pairs rated",
+    "passed": true
+  },
+  {
+    "name": "Agreement, kappa, alpha",
+    "expected": [
+      "56.5%",
+      "0.05",
+      "0.06"
+    ],
+    "actual": [
+      "56.5%",
+      "0.05",
+      "0.06"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Unrated code",
+    "expected": [
+      "N/A",
+      "N/A"
+    ],
+    "actual": [
+      "N/A",
+      "N/A"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Report parent count",
+    "expected": 9,
+    "actual": 9,
+    "passed": true
+  },
+  {
+    "name": "Report all count",
+    "expected": 9,
+    "actual": 9,
+    "passed": true
+  },
+  {
+    "name": "Matrix CSV all references",
+    "expected": 9,
+    "actual": 8,
+    "passed": false
+  },
+  {
+    "name": "Markdown deep hierarchy",
+    "expected": true,
+    "actual": false,
+    "passed": false
+  },
+  {
+    "name": "QDC XML code count",
+    "expected": 5,
+    "actual": 5,
+    "passed": true
+  },
+  {
+    "name": "Stable QDC identifiers",
+    "expected": true,
+    "actual": false,
+    "passed": false
+  },
+  {
+    "name": "Concept nodes",
+    "expected": 5,
+    "actual": 5,
+    "passed": true
+  },
+  {
+    "name": "Relationship added",
+    "expected": 1,
+    "actual": 1,
+    "passed": true
+  },
+  {
+    "name": "Relationship removed",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "name": "Hierarchy includes grandchild",
+    "expected": true,
+    "actual": false,
+    "passed": false
+  },
+  {
+    "name": "Pairwise Jaccard d0/d1 = 1/2",
+    "expected": "0.50",
+    "actual": "0.50",
+    "passed": true
+  },
+  {
+    "name": "Dendrogram all merges",
+    "expected": 6,
+    "actual": 6,
+    "passed": true
+  },
+  {
+    "name": "Compared cases share risk",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Chart counts through Chart.js",
+    "expected": [
+      4,
+      3,
+      1,
+      1
+    ],
+    "actual": [
+      4,
+      3,
+      1,
+      1
+    ],
+    "passed": true
+  },
+  {
+    "name": "Word cloud avoids truncated accented word",
+    "expected": 0,
+    "actual": 1,
+    "passed": false
+  },
+  {
+    "name": "Sentiment selected additions",
+    "expected": 13,
+    "actual": 13,
+    "passed": true
+  },
+  {
+    "name": "Sentiment rerun idempotent",
+    "expected": 13,
+    "actual": 13,
+    "passed": true
+  },
+  {
+    "name": "TFIDF remote adds seven",
+    "expected": 20,
+    "actual": 20,
+    "passed": true
+  },
+  {
+    "name": "TFIDF avoids truncated accented word",
+    "expected": 0,
+    "actual": 1,
+    "passed": false
+  },
+  {
+    "name": "Linked entity result count",
+    "expected": 2,
+    "actual": 4,
+    "passed": false
+  },
+  {
+    "name": "Only one matching coder B source for repeated title/text",
+    "expected": "5 of 35 pairs rated",
+    "actual": "10 of 35 pairs rated",
+    "passed": false
+  }
+]

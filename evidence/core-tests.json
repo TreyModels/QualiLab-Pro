@@ -1,0 +1,149 @@
+[
+  {
+    "case": "stale_tab",
+    "result": "pass",
+    "reason": "",
+    "seconds": 3.75,
+    "errors": []
+  },
+  {
+    "case": "snapshots_independent",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.75,
+    "errors": []
+  },
+  {
+    "case": "csv_unquoted",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.56,
+    "errors": []
+  },
+  {
+    "case": "legacy_reset",
+    "result": "pass",
+    "reason": "",
+    "seconds": 5.23,
+    "errors": []
+  },
+  {
+    "case": "code_memo_rename",
+    "result": "pass",
+    "reason": "",
+    "seconds": 2.16,
+    "errors": []
+  },
+  {
+    "case": "doc_memo_edit",
+    "result": "pass",
+    "reason": "",
+    "seconds": 2.52,
+    "errors": []
+  },
+  {
+    "case": "csv_multiline",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.98,
+    "errors": []
+  },
+  {
+    "case": "crlf_backup",
+    "result": "pass",
+    "reason": "",
+    "seconds": 2.63,
+    "errors": []
+  },
+  {
+    "case": "three_level_markdown",
+    "result": "pass",
+    "reason": "",
+    "seconds": 2.32,
+    "errors": []
+  },
+  {
+    "case": "malformed_backup",
+    "result": "pass",
+    "reason": "",
+    "seconds": 2.21,
+    "errors": []
+  },
+  {
+    "case": "unicode_selection",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.41,
+    "errors": []
+  },
+  {
+    "case": "stale_selected_source",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.53,
+    "errors": []
+  },
+  {
+    "case": "restore_reload",
+    "result": "pass",
+    "reason": "",
+    "seconds": 2.43,
+    "errors": []
+  },
+  {
+    "case": "delete_undo",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.36,
+    "errors": []
+  },
+  {
+    "case": "export_round_trip",
+    "result": "pass",
+    "reason": "",
+    "seconds": 4.39,
+    "errors": []
+  },
+  {
+    "case": "qdc_export",
+    "result": "pass",
+    "reason": "",
+    "seconds": 1.22,
+    "errors": []
+  },
+  {
+    "case": "over_quota_local",
+    "result": "pass",
+    "reason": "",
+    "seconds": 18.64,
+    "errors": []
+  },
+  {
+    "case": "codebook_remove",
+    "result": "pass",
+    "reason": "",
+    "seconds": 2.28,
+    "errors": []
+  },
+  {
+    "case": "media_roundtrip",
+    "result": "pass",
+    "reason": "",
+    "seconds": 3.23,
+    "errors": []
+  },
+  {
+    "case": "image_regions",
+    "result": "pass",
+    "reason": "",
+    "seconds": 2.7,
+    "errors": []
+  },
+  {
+    "case": "groups_many_to_many",
+    "result": "pass",
+    "reason": "",
+    "seconds": 3.22,
+    "errors": []
+  }
+]

@@ -1,0 +1,152 @@
+.cmp-irr {
+  min-width: 0;
+  max-width: 100%;
+  --cmp-rule: #dce6e3;
+  font-size: 13px;
+}
+.cmp-irr .cmp-line,
+.cmp-irr .cmp-buttons,
+.cmp-irr .cmp-totals {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.cmp-irr .cmp-line {
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.cmp-irr p,
+.cmp-irr #rated,
+.cmp-irr .cmp-totals {
+  font-size: 12.5px;
+  color: #55696b;
+  line-height: 1.55;
+  margin: 7px 0;
+}
+.cmp-irr #agreement-mode {
+  width: auto;
+  max-width: 100%;
+}
+.cmp-irr .cmp-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 14px 0;
+}
+.cmp-irr .cmp-stats > div {
+  border-radius: 10px;
+  background: #f2f7f6;
+  color: #536a69;
+  font-size: 12px;
+  padding: 13px 14px;
+}
+.cmp-irr .cmp-stats strong {
+  display: block;
+  color: #15463c;
+  font-size: 22px;
+  font-weight: 650;
+  margin-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.cmp-irr .cmp-wrap {
+  max-height: 56vh;
+  overflow: auto;
+  margin: 15px 0;
+  border: 1px solid var(--cmp-rule);
+  border-radius: 10px;
+}
+.cmp-irr #irr-table {
+  font: inherit;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+  border-spacing: 0;
+  min-width: 100%;
+  border-collapse: separate;
+}
+.cmp-irr #irr-table th,
+.cmp-irr #irr-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--cmp-rule);
+  text-align: center;
+}
+.cmp-irr #irr-table th {
+  position: sticky;
+  background: white;
+  font-weight: 550;
+  line-height: 1.4;
+  min-width: 99px;
+  max-width: 230px;
+  overflow-wrap: anywhere;
+}
+.cmp-irr #irr-table thead th {
+  top: 0;
+  z-index: 2;
+  background: #f7faf9;
+}
+.cmp-irr #irr-table th small {
+  display: block;
+  color: #657775;
+  font-size: 11px;
+  background: none;
+}
+.cmp-irr #irr-table th:first-child {
+  left: 0;
+  min-width: 144px;
+  max-width: 230px;
+  text-align: left;
+  z-index: 1;
+}
+.cmp-irr #irr-table thead th:first-child {
+  z-index: 3;
+}
+.cmp-irr #irr-table th span {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  margin-right: 7px;
+}
+.cmp-irr .cmp-cell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 4px 7px;
+  border-radius: 6px;
+  background: #edf0f0;
+  color: #607273;
+  min-width: 62px;
+  min-height: 33px;
+}
+.cmp-irr .cmp-cell.disagree {
+  background: #fff0d9;
+  color: #824b00;
+}
+.cmp-irr .cmp-cell.agree {
+  background: #def4ec;
+  color: #08664f;
+}
+.cmp-irr .cmp-cell button {
+  padding: 4px;
+  background: white;
+  border-radius: 5px;
+  min-width: 25px;
+  font-weight: 660;
+  line-height: 1.2;
+}
+.cmp-irr .cmp-cell button:hover {
+  outline: 1px solid currentColor;
+}
+@media (max-width: 700px) {
+  .cmp-irr .cmp-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cmp-irr #irr-table th:first-child {
+    min-width: 102px;
+    max-width: 116px;
+  }
+  .cmp-irr .cmp-stats strong {
+    font-size: 19px;
+  }
+}

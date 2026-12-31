@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Detect the earlier workspace at the same file location",
+    "expected": "Loaded earlier version",
+    "actual": "Loaded earlier version",
+    "passed": true
+  },
+  {
+    "name": "Keep imported sources and the v4 study",
+    "expected": [
+      5,
+      "Remote Work Study"
+    ],
+    "actual": [
+      5,
+      "Remote Work Study"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Keep the stored v4 recovery point",
+    "expected": 1,
+    "actual": 1,
+    "passed": true
+  },
+  {
+    "name": "Keep edits after first v6 save and reload",
+    "expected": 6,
+    "actual": 6,
+    "passed": true
+  },
+  {
+    "name": "Preserve every prior coded passage and offset",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Leave the original v4 local storage entry untouched",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Migrate and reload without browser errors",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  }
+]

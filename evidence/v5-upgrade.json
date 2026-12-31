@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Recognize v5 IndexedDB without altering either database entry",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Preserve imported v5 source, codes, ranges, memos and checkpoints",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Saving a finding keeps v5 data separate",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Migrated findings re-open with four current quotations",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  }
+]

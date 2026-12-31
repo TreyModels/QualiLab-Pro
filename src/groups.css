@@ -1,0 +1,364 @@
+.gp-root {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  padding: clamp(14px, 2.3vw, 36px);
+  color: #1c3137;
+}
+.gp-head,
+.gp-tools,
+.gp-tabs,
+.gp-actions,
+.gp-tags,
+.gp-links,
+.gp-match,
+.gp-root button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gp-head,
+.gp-tools,
+.gp-actions,
+.gp-tags,
+.gp-links,
+.gp-match {
+  flex-wrap: wrap;
+}
+.gp-head {
+  justify-content: space-between;
+  gap: 16px;
+}
+.gp-head h2 {
+  font-size: 24px;
+  letter-spacing: -0.65px;
+  margin: 0 0 6px;
+}
+.gp-root .muted,
+.gp-form .muted {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+  color: #627375;
+}
+.gp-root svg,
+.gp-form svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.gp-root .btn,
+.gp-form .btn {
+  font-size: 13px;
+}
+.gp-root .btn.primary {
+  color: white;
+}
+.gp-tabs {
+  border-bottom: 1px solid #dce5e2;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.gp-tabs button {
+  font-weight: 550;
+  font-size: 14px;
+  color: #536568;
+  min-height: 44px;
+  border-bottom: 2px solid transparent;
+  padding: 7px 2px;
+}
+.gp-tabs button[aria-pressed="true"] {
+  border-bottom-color: #0b785f;
+  color: #086b56;
+}
+.gp-tabs small {
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 6px;
+  color: #516866;
+  background: #e7eeec;
+}
+.gp-sheet {
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  background: white;
+  border: 1px solid #dce5e2;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.gp-tools {
+  padding: 16px;
+  background: white;
+}
+.gp-tools .field {
+  width: auto;
+  max-width: 220px;
+  margin: 0;
+  background: white;
+  border-radius: 7px;
+  font-size: 13px;
+  padding: 8px 12px;
+  min-height: 36px;
+}
+.gp-tools .searchbox {
+  max-width: 365px;
+  flex: 1 1 210px;
+}
+.gp-tools .muted {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.gp-table {
+  overflow: auto;
+  min-height: 140px;
+}
+.gp-table table {
+  border-spacing: 0;
+  border-collapse: separate;
+  width: 100%;
+  font-size: 13px;
+  text-align: left;
+}
+.gp-table :is(td, th) {
+  text-align: left;
+  min-width: 90px;
+  max-width: 420px;
+  padding: 14px 18px;
+  border-top: 1px solid #e4ebe9;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+}
+.gp-table thead th {
+  background: #f6f9f8;
+  color: #526669;
+  font-size: 12px;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+.gp-table tr > :first-child {
+  min-width: 190px;
+  width: 23%;
+}
+.gp-table tr > :last-child {
+  min-width: 60px;
+  width: 60px;
+  padding: 8px 14px;
+  position: sticky;
+  right: 0;
+}
+.gp-table td:last-child {
+  background: white;
+}
+.gp-table tbody tr:hover,
+.gp-table tbody tr:hover td:last-child {
+  background: #f8fbfa;
+}
+.gp-links,
+.gp-tags {
+  gap: 6px;
+}
+.gp-links button,
+.gp-name {
+  text-align: left;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  gap: 5px;
+}
+.gp-name {
+  font-weight: 620;
+  color: #22383c;
+}
+.gp-linked {
+  display: block;
+  color: #657476;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.55;
+  margin-top: 4px;
+}
+.gp-links button {
+  font-size: 12px;
+  background: #eaf5f1;
+  border-radius: 6px;
+  color: #076b59;
+  padding: 4px 8px;
+}
+.gp-links svg,
+.gp-name svg {
+  width: 13px;
+  height: 13px;
+}
+.gp-table tr > :nth-last-child(2) {
+  min-width: 195px;
+}
+.gp-tags span {
+  display: inline-block;
+  max-width: 100%;
+  background: #f1f4f5;
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  line-height: 1.5;
+  color: #55676d;
+}
+.gp-tags b {
+  font-weight: 620;
+  color: #253f43;
+  margin-right: 4px;
+}
+.gp-blank {
+  text-align: center;
+  padding: clamp(28px, 5.5vw, 80px) 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border-top: 1px solid #e8edeb;
+  gap: 11px;
+}
+.gp-blank > svg {
+  width: 32px;
+  height: 32px;
+  color: #09745e;
+}
+.gp-blank h3 {
+  font-size: 17px;
+  margin: 0;
+}
+.gp-form {
+  display: grid;
+  gap: 15px;
+  font-size: 13px;
+}
+.gp-form label,
+.gp-fields legend {
+  font-weight: 550;
+}
+.gp-form h3 {
+  overflow-wrap: anywhere;
+}
+.gp-form .field {
+  width: 100%;
+  min-width: 0;
+  margin: 5px 0 0;
+  padding: 9px;
+}
+.gp-fields {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.gp-fields legend {
+  margin-bottom: 10px;
+  padding: 0;
+}
+.gp-standard {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.gp-attr {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) auto;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.gp-attr .field {
+  margin: 0;
+}
+.gp-match .searchbox {
+  flex: 1 1 140px;
+}
+.gp-pick {
+  max-height: 27vh;
+  overflow: auto;
+  padding: 5px;
+  border: 1px solid #e0e7e4;
+  border-radius: 8px;
+  margin-top: 9px;
+}
+.gp-pick label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 450;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+}
+.gp-pick label:has(input:checked) {
+  background: #e7f6f0;
+  color: #075f4c;
+}
+.gp-pick input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin: 0;
+  accent-color: #08765f;
+}
+@media (max-width: 700px) {
+  .gp-root {
+    gap: 13px;
+  }
+  .gp-head h2 {
+    font-size: 21px;
+  }
+  .gp-tabs {
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .gp-tabs button {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .gp-tabs button svg,
+  .gp-tabs small {
+    display: none;
+  }
+  .gp-table :is(td, th) {
+    padding: 11px;
+  }
+  .gp-table tr > :first-child {
+    min-width: 132px;
+  }
+  .gp-tools {
+    padding: 10px;
+  }
+  .gp-tools .searchbox {
+    max-width: none;
+    flex-basis: 100%;
+  }
+  .gp-tools .field {
+    max-width: 170px;
+  }
+  .gp-root .btn {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .gp-root .gp-sheet {
+    min-height: 360px;
+    flex: 1 0 360px;
+  }
+  .gp-root .gp-actions {
+    gap: 6px;
+  }
+  .gp-root .gp-table tr > :last-child {
+    min-width: 47px;
+    width: 47px;
+    padding: 5px;
+  }
+  .gp-standard {
+    grid-template-columns: 1fr;
+  }
+}

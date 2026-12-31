@@ -1,0 +1,326 @@
+[
+  {
+    "name": "Manual download matches shipped copy",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Standalone guide contains 14 chapters and 6 exercises",
+    "expected": [
+      14,
+      6
+    ],
+    "actual": [
+      14,
+      6
+    ],
+    "passed": true
+  },
+  {
+    "name": "Manual handles empty results",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Manual search finds agreement chapter",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Example finding with three positions",
+    "expected": 4,
+    "actual": 4,
+    "passed": true
+  },
+  {
+    "name": "Count distinct supporting and challenging sources",
+    "expected": [
+      "2",
+      "1"
+    ],
+    "actual": [
+      "2",
+      "1"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Excluding the only challenger",
+    "expected": [
+      "2",
+      "0"
+    ],
+    "actual": [
+      "2",
+      "0"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Excluding one of two supporters",
+    "expected": [
+      "1",
+      "1"
+    ],
+    "actual": [
+      "1",
+      "1"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Exclusion leaves stored evidence intact",
+    "expected": 4,
+    "actual": 4,
+    "passed": true
+  },
+  {
+    "name": "Numbered source labels replace original titles",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Offline evidence packet renders all four items",
+    "expected": 4,
+    "actual": 4,
+    "passed": true
+  },
+  {
+    "name": "Portable label exclusion toggles live evidence",
+    "expected": 2,
+    "actual": 2,
+    "passed": true
+  },
+  {
+    "name": "Export recomputes the challenge count",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "No matching items in filtered exported view",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Evidence CSV exports each rationale and offset",
+    "expected": [
+      5,
+      true
+    ],
+    "actual": [
+      5,
+      true
+    ],
+    "passed": true
+  },
+  {
+    "name": "Uncited sources only shows third interview",
+    "expected": [
+      "P03 - Elena Rostova"
+    ],
+    "actual": [
+      "P03 - Elena Rostova"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Adding the last missing source refreshes filters",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "name": "Mark evidence reviewed",
+    "expected": "Reviewed",
+    "actual": "Reviewed",
+    "passed": true
+  },
+  {
+    "name": "Evidence edits reopen a finding",
+    "expected": "Draft",
+    "actual": "Draft",
+    "passed": true
+  },
+  {
+    "name": "Text that resembles markup is preserved literally",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Removing one citation preserves data in Studio",
+    "expected": 21,
+    "actual": 21,
+    "passed": true
+  },
+  {
+    "name": "Undo recovers deleted rationale",
+    "expected": 5,
+    "actual": 5,
+    "passed": true
+  },
+  {
+    "name": "Redo restores original number of citations",
+    "expected": 4,
+    "actual": 4,
+    "passed": true
+  },
+  {
+    "name": "Edited reference is flagged and excluded",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Explicit review accepts updated text",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "JSON round trip preserves saved findings",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Project search finds a rationale",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Finding layout at 320 pixels",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Finding layout at 390 pixels",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Finding layout at 820 pixels",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Finding layout at 1024 pixels",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Finding layout at 1440 pixels",
+    "expected": [],
+    "actual": [],
+    "passed": true
+  },
+  {
+    "name": "Deleting a source also removes its saved quotations",
+    "expected": 3,
+    "actual": 3,
+    "passed": true
+  },
+  {
+    "name": "Undo source deletion restores citations",
+    "expected": 4,
+    "actual": 4,
+    "passed": true
+  },
+  {
+    "name": "Two sources share the direct codes",
+    "expected": "2",
+    "actual": "2",
+    "passed": true
+  },
+  {
+    "name": "One source has a strict overlap",
+    "expected": "1",
+    "actual": "1",
+    "passed": true
+  },
+  {
+    "name": "Symmetric matrix",
+    "expected": "1",
+    "actual": "1",
+    "passed": true
+  },
+  {
+    "name": "Overlap opens two actual references",
+    "expected": 2,
+    "actual": 2,
+    "passed": true
+  },
+  {
+    "name": "Create a finding from a matrix cell",
+    "expected": "Focus",
+    "actual": "Focus",
+    "passed": true
+  },
+  {
+    "name": "Cases combine interviews but count once",
+    "expected": "3",
+    "actual": "3",
+    "passed": true
+  },
+  {
+    "name": "Filter case pairs by attribute",
+    "expected": "1",
+    "actual": "1",
+    "passed": true
+  },
+  {
+    "name": "Shared case draws from distinct sources",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "name": "Scoping case matrix excludes linked sources outside scope",
+    "expected": "0",
+    "actual": "0",
+    "passed": true
+  },
+  {
+    "name": "Missing attribute forms a filterable group",
+    "expected": "1",
+    "actual": "1",
+    "passed": true
+  },
+  {
+    "name": "Matrix CSV includes labels and full dimensions",
+    "expected": [
+      6,
+      6,
+      "1"
+    ],
+    "actual": [
+      6,
+      6,
+      "1"
+    ],
+    "passed": true
+  },
+  {
+    "name": "Search includes paths and descendants",
+    "expected": 3,
+    "actual": 3,
+    "passed": true
+  },
+  {
+    "name": "Phone intersection matrix scrolls inside its panel",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  }
+]

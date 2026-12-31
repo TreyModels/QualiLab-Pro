@@ -1509,6 +1509,15 @@ function Reader(v) {
           >
             Import sources
           </button>
+          <button
+            className="btn"
+            onClick={() => {
+              v.setUI({ guideTopic: "practice" });
+              open({ kind: "help" });
+            }}
+          >
+            Try practice data
+          </button>
         </div>
       ) : (
         <>

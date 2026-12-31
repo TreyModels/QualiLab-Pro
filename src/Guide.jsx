@@ -178,7 +178,7 @@ function Exercise({ v, topic }) {
         ))}
       </div>
       <ol className="gd-steps">
-        {tasks.map(([label], i) => (
+        {(ready ? tasks : tasks.slice(0, 1)).map(([label], i) => (
           <li key={label} ref={i === step ? activeTask : null}>
             <button
               className="gd-step"

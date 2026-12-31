@@ -1,4 +1,4 @@
-import { example, validate } from "./model";
+import { blank, validate } from "./model";
 const key = "qualilab_pro_workspace_v6",
   store = "workspaces";
 let database,
@@ -97,13 +97,13 @@ export async function start() {
     if (damaged) break;
   }
   if (damaged) conflict = true;
-  const p = example();
+  const p = blank();
   return {
     workspace: { activeProjectId: p.id, projects: [p] },
     status: damaged
       ? "Unreadable storage · Export only"
       : database || browser
-        ? "Local demo"
+        ? "New project"
         : "Unsaved · Export now",
   };
 }

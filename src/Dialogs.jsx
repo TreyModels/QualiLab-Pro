@@ -227,7 +227,7 @@ function ProjectList({
           id="btn-reset-demo"
           onClick={() => addProject(example())}
         >
-          Open new sample
+          Create practice project
         </button>
       </div>
     </Popup>

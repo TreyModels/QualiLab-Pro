@@ -1,12 +1,12 @@
 # QualiLab Pro 6.0
 
-Open `dist/QualiLab-Pro.html` in a current desktop browser with JavaScript enabled. The bundled React application runs from disk. The same bytes are used for the updated workbench under its original filename. Run the six-step practice study from **Guide** or press **?**. A separate searchable and printable copy is in `dist/QualiLab-Guide.html`. The comparison with NVivo opens separately in `dist/QualiLab-Audit.html`.
+Open `dist/QualiLab-Pro.html` in a current desktop browser with JavaScript enabled. The bundled React application runs from disk. The same bytes are used for the updated workbench under its original filename. Choose **Try practice data** or open **Guide** to create a separate practice project with four fictional interviews. A separate searchable and printable copy is in `dist/QualiLab-Guide.html`. The comparison with NVivo opens separately in `dist/QualiLab-Audit.html`.
 
 ## Using an existing project
 
 1. Before moving an earlier file or changing browsers, export each active project as a JSON backup. Keep the original recording with it.
 2. Open the new workbench at the same file location and in the same browser profile when possible. It looks for v6, v5, v4 and then v3 data. The first saved change writes the separate v6 store. Browser rules for local file storage vary.
-3. If the demo opens instead of your study, use **Import** and choose the earlier JSON backup. Each imported project gets its own identity. Check source counts, coded passages and the code hierarchy before continuing.
+3. New visitors start with an empty project. To restore a study, use **Import** and choose the earlier JSON backup. Each imported project gets its own identity. Check source counts, coded passages and the code hierarchy before continuing.
 4. A status of **Conflict** or **Unsaved** means you should export your current project before reloading. Import that export as a separate project and compare it with the last saved version. There is no automatic merge.
 
 ## Try the new tools
